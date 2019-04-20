@@ -1,1 +1,1 @@
-Welcome to the magnetag-docs wiki!
+Welcome to MagneTag!
