@@ -1,4 +1,4 @@
-Home
+[Home](Home)
 
-[Getting Started]
-* [Know Your System]
+[Getting Started](Getting Started)
+* [Know Your System](Know Your System)
